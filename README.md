@@ -12,7 +12,7 @@ To find the notes, click on the specific module folder and navigate through the 
 
 | # | Module | Notes |
 |---|---|---|
-| **1** | Communication in a Connected World | [View Notes](Link) |
+| **1** | Communication in a Connected World | [View Notes](https://github.com/vincenthuynh1409/CNA-Networking-Basics-Notes/blob/main/Module%201%20-%20Communication%20in%20a%20Connected%20World.md) |
 
 That's pretty much it. Happy reading :)
 
